@@ -1,0 +1,4 @@
+interface:
+  display_name: "Penguin Tutor · 大学理工科学习导师"
+  short_description: "从课程讲义和历年真题制定学习路线，按考试规则训练解题并整理章节笔记"
+  default_prompt: "请用 $penguin-tutor 带我学这门课，先问清需求，再给我学习路线。"
