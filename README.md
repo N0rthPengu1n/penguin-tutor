@@ -1,6 +1,4 @@
-# 🐧 Penguin Tutor
-
-**Your Personal AI Tutor for University & Final Exams**
+![Penguin Tutor — Your Personal AI Tutor for University & Final Exams](assets/banner.png)
 
 一个专为大学生，尤其是海外理工科留学生设计的 AI 私人学习导师 Skill。
 
